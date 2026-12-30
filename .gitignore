@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.env
+npm-debug.log
+*.jks
+*.p12
+*.key
+*.keystore
+web-build/
+dist/
+*.db
