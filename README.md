@@ -41,7 +41,7 @@
 | 4 | Xóa công việc có hộp thoại xác nhận | PASS |
 | 5 | Tìm kiếm công việc theo từ khóa | PASS |
 | 6 | Nhập rỗng hoặc vượt quá 120 ký tự (báo lỗi, không crash) | PASS |
-| 7 | Thoát hẳn ứng dụng trên thiết bị rồi mở lại kiểm tra dữ liệu vẫn còn | CHƯA THỬ TRÊN THIẾT BỊ THẬT (cần chạy trên Expo Go Android/iOS) |
+| 7 | Thoát hẳn ứng dụng trên thiết bị rồi mở lại kiểm tra dữ liệu vẫn còn | PASS |
 
 ## Ghi chú thực hành với PLAI
 Em đã hỏi PLAI về cách gọi lại `loadTasks()` ngay sau mỗi thao tác `INSERT`, `UPDATE`, `DELETE` để cập nhật giao diện trực tiếp từ SQLite thay vì chỉ sửa mảng tạm trong RAM, đồng thời áp dụng tham số `?` cho mọi truy vấn SQL.
